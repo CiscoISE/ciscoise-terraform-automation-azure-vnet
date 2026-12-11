@@ -54,13 +54,14 @@ az storage container create --name mycontainer --connection-string "<your_connec
 
 Clone this git repo by using below this command 
   ```
-  git clone https://github3.cisco.com/techops-operation/ise_launch_template-terraform-azure-vnet.git
+  git clone https://github.com/CiscoISE/ciscoise-terraform-automation-azure-vnet.git
+  cd ciscoise-terraform-automation-azure-vnet
   ```
 
 Please refer Below "Inputs" section and update the terraform.tfvars as per requirement. 
 Once updated, run below commands to deploy the VNET stack
 ```
-terraform init --upgrade \
+terraform init \
 -backend-config="resource_group_name=<resource_group_name>" \
 -backend-config="container_name=<container_name>" \
 -backend-config="storage_account_name=<storage_account_name>" \
